@@ -1,0 +1,112 @@
+/* Common part start */
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a{
+  text-decoration: none;
+}
+ul{
+  list-style: none;
+}
+img{
+  vertical-align: middle;
+}
+/* Common part end */
+/* NAV PART START */
+.menu_bg{
+  background-color: #1C1E53;
+  padding: 30px 0;
+}
+.menu_bg ul li a{
+    color: #fff !important;
+    font-family: "Poppins", serif;
+    padding: 10px 20px !important;
+
+}
+.menu_bg ul li:last-child a{
+  border: 2px solid #fff;
+  padding: 10px 20px !important;
+  border-radius: 30px;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+}
+/* NAV PART END */
+/* ABOUT PART START */
+#benefit .benefit_main{
+    margin-bottom: 128px;
+}
+#benefit .benefit_main h2{
+    margin: 0 auto;
+    text-align: center;
+    width: 630px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 64px;
+    padding-bottom: 48px;
+}
+#benefit .benefit_main .benefit_cards{
+    display: flex;
+    justify-content: space-between;
+}
+#benefit .benefit_main .benefit_cards .benefit_card{
+    padding: 48px;
+    background-color: #F4F6FC;
+    width: 32%;
+}
+#benefit .benefit_main .benefit_cards .benefit_card h6{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #282938;
+    margin-top: 20px;
+}
+#benefit .benefit_main .benefit_cards .benefit_card p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #282938;
+    margin-top: 10px;
+    width: 324px;
+}
+
+
+
+
+/* ABOUT PART END */
+
+
+/* FOOTER PART START */
+#frt h2{
+   text-align: center; 
+  font-size: 16px;
+  color: #2d2d2d;
+}
+#frt span{
+    color: red;
+    cursor: pointer;
+}
+#frt p{
+    text-align: center;
+}
+#frt a{
+    padding: 10px 10px;
+    margin: 5px;
+    color: black;
+    background-color: #fff !important;
+    border: 1px solid #262626;
+    border-radius: 50%;
+    transition: 0.5s;
+
+}
+#frt a:hover{
+    background-color: red !important;
+}
+
+
+
+
+
+/* FOOTER PART END */
